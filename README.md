@@ -1,2 +1,2 @@
-# three_test
-我的三面有关文件
+# FruitRecognition
+水果图像识别程序
